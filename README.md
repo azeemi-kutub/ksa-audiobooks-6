@@ -7,3 +7,4 @@ The voice is computer generated.
 - خواتین کے مسائل (`khawateen-ke-masail/`), 310 chapters
 - اولی الالباب (`ulil-albab/`), 39 chapters
 - الست بربکم (`alastu-birabbikum/`), 36 chapters
+- اللہ کے محبوب ﷺ (`allah-ke-mehboob/`), 22 chapters
