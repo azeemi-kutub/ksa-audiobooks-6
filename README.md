@@ -4,3 +4,4 @@ Chapter audio for [Azeemi Kutub](https://azeemi-kutub.github.io/), where the boo
 The voice is computer generated.
 
 - فقیر کی ڈاک (`faqeer-ki-daak/`), 87 chapters
+- خواتین کے مسائل (`khawateen-ke-masail/`), 310 chapters
