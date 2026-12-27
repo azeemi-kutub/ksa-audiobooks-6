@@ -8,3 +8,4 @@ The voice is computer generated.
 - اولی الالباب (`ulil-albab/`), 39 chapters
 - الست بربکم (`alastu-birabbikum/`), 36 chapters
 - اللہ کے محبوب ﷺ (`allah-ke-mehboob/`), 22 chapters
+- آج کی بات (`aaj-ki-baat/`), 49 chapters
